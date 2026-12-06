@@ -1,0 +1,9 @@
+{
+  "name": "tellysms-frontend",
+  "version": "1.0.0",
+  "private": true,
+  "description": "TellySMS front end: SMS verification numbers, airtime and data, Naira wallet. No build step.",
+  "scripts": { "start": "npx serve ." },
+  "author": "Femi Roland",
+  "license": "MIT"
+}
