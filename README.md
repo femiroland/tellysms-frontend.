@@ -1,14 +1,14 @@
-TellySMS — SMS Platform Frontend
+**TellySMS — SMS Platform Frontend**
 
 A fintech-inspired web application interface for virtual phone numbers, SMS verification, airtime and data purchases, and digital wallet management.
 
-View Live Demo - https://tellysms-frontend.vercel.app
+**Live Demo** - https://tellysms-frontend.vercel.app
 
-Overview
+**Overview**
 
 TellySMS is a frontend demonstration of an SMS and digital services platform. It features a responsive interface, interactive dashboard, wallet experience and administrative controls, built with vanilla HTML, CSS and JavaScript.
 
-Features
+**Features**
 
 * Responsive landing page with pricing and service information.
 * User registration and sign-in interfaces.
@@ -21,7 +21,7 @@ Features
 * Administrative dashboard for service and provider management.
 * Dark and light themes.
 
-Demo Environment
+**Demo Environment**
 
 The deployed application runs in demonstration mode without a connected backend.
 
@@ -29,7 +29,7 @@ The deployed application runs in demonstration mode without a connected backend.
 * Browser LocalStorage provides client-side persistence.
 * Payment processing, SMS delivery and provider integrations are not live.
 
-Built With
+**Built With**
 
 * HTML5
 * CSS3
@@ -37,10 +37,10 @@ Built With
 * LocalStorage
 * Vercel
 
-Developer
+**Developer**
 
-Femi Roland — Frontend Developer
+**Femi Roland** — Frontend Developer
 
-* GitHub - https://github.com/femiroland
-* X - https://x.com/thefemiroland
-* LinkedIn - https://www.linkedin.com/in/femiroland/
+* **GitHub** - https://github.com/femiroland
+* **X** - https://x.com/thefemiroland
+* **LinkedIn** - https://www.linkedin.com/in/femiroland/
